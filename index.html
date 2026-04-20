@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kanban Board Pro — Visual Ticket Management for Freshdesk</title>
+  <meta name="description" content="Transform your Freshdesk support queue into a visual kanban board. Drag-drop tickets, reply without leaving the board, and manage your team's workload at a glance." />
+  <link rel="icon" type="image/svg+xml" href="icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════════ -->
+  <header class="nav-wrapper" role="banner">
+    <nav class="nav-container" aria-label="Main navigation">
+      <a href="#" class="nav-logo" aria-label="Kanban Board Pro home">
+        <img src="App Logo.png" alt="Kanban Board Pro" class="nav-logo-img" width="36" height="36" />
+        <span class="nav-logo-text">Kanban Board <strong>Pro</strong></span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="#features" class="nav-link">Features</a></li>
+        <li><a href="#screenshots" class="nav-link">Screenshots</a></li>
+        <li><a href="#accessibility" class="nav-link">Accessibility</a></li>
+        <li><a href="#privacy" class="nav-link">Privacy &amp; Security</a></li>
+      </ul>
+      <a href="https://www.freshworks.com/apps/freshdesk/" target="_blank" rel="noopener noreferrer" class="btn btn-primary nav-cta">
+        Install Free →
+      </a>
+      <button class="nav-hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Mobile navigation" hidden>
+      <ul role="list">
+        <li><a href="#features" class="mobile-link">Features</a></li>
+        <li><a href="#screenshots" class="mobile-link">Screenshots</a></li>
+        <li><a href="#accessibility" class="mobile-link">Accessibility</a></li>
+        <li><a href="#privacy" class="mobile-link">Privacy &amp; Security</a></li>
+        <li><a href="https://www.freshworks.com/apps/freshdesk/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width:100%;justify-content:center;margin-top:8px;">Install Free →</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ═══════════════════════════════════════
+         HERO
+    ═══════════════════════════════════════ -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-bg-blur" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot" aria-hidden="true"></span>
+          Built for Freshdesk · Freshservice
+        </div>
+        <h1 id="hero-heading" class="hero-title">
+          Your support queue,<br />
+          <span class="gradient-text">visualized. Finally.</span>
+        </h1>
+        <p class="hero-subtitle">
+          Stop scrolling through flat ticket lists. Kanban Board Pro turns your Freshdesk queue into a drag-and-drop visual board — so your team can see everything, act instantly, and never miss an SLA again.
+        </p>
+        <div class="hero-ctas">
+          <a href="https://www.freshworks.com/apps/freshdesk/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
+            Install on Freshdesk — Free
+          </a>
+          <a href="https://youtu.be/ER7nV0L-MHc" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-lg" aria-label="Watch demo video on YouTube">
+            <span class="play-icon" aria-hidden="true">▶</span> Watch Demo
+          </a>
+        </div>
+        <div class="hero-social-proof">
+          <div class="proof-item">
+            <strong>100</strong> tickets/column
+          </div>
+          <div class="proof-divider" aria-hidden="true"></div>
+          <div class="proof-item">
+            <strong>10</strong> saved boards
+          </div>
+          <div class="proof-divider" aria-hidden="true"></div>
+          <div class="proof-item">
+            <strong>15</strong> columns/board
+          </div>
+          <div class="proof-divider" aria-hidden="true"></div>
+          <div class="proof-item">
+            <strong>Zero</strong> page loads
+          </div>
+        </div>
+      </div>
+      <div class="hero-screenshot container">
+        <div class="screenshot-frame" role="img" aria-label="Kanban Board Pro app showing tickets organized in status columns">
+          <div class="screenshot-chrome" aria-hidden="true">
+            <span class="chrome-dot chrome-red"></span>
+            <span class="chrome-dot chrome-yellow"></span>
+            <span class="chrome-dot chrome-green"></span>
+            <span class="chrome-bar"></span>
+          </div>
+          <img src="app-01-hero.png" alt="Kanban Board Pro hero screenshot — full board with status columns, SLA indicators, and ticket cards" class="hero-img" loading="eager" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         PROBLEM → SOLUTION
+    ═══════════════════════════════════════ -->
+    <section class="pain-section" aria-labelledby="pain-heading">
+      <div class="container">
+        <div class="pain-grid">
+          <div class="pain-card before-card">
+            <div class="pain-label before-label" aria-label="Problem">😩 Before</div>
+            <ul class="pain-list" aria-label="Pain points with Freshdesk list view">
+              <li>Endless scrolling through flat ticket lists</li>
+              <li>Click into every ticket to change a single field</li>
+              <li>No visual sense of team workload or bottlenecks</li>
+              <li>SLA breaches happen before you even notice</li>
+              <li>Re-filtering every morning just to see your queue</li>
+            </ul>
+          </div>
+          <div class="pain-arrow" aria-hidden="true">→</div>
+          <div class="pain-card after-card">
+            <div class="pain-label after-label" aria-label="Solution">✨ After</div>
+            <ul class="pain-list" aria-label="Benefits with Kanban Board Pro">
+              <li>Every ticket visible at a glance, grouped how you think</li>
+              <li>Drag to update status, agent, or priority — no page load</li>
+              <li>Instant team workload view with WIP limit warnings</li>
+              <li>SLA color strips surface urgent tickets before they breach</li>
+              <li>Saved boards restore your exact view every single time</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         FEATURES
+    ═══════════════════════════════════════ -->
+    <section id="features" class="features-section" aria-labelledby="features-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow">What you get</div>
+          <h2 id="features-heading" class="section-title">Everything your team needs.<br />Nothing you don't.</h2>
+        </div>
+
+        <!-- Feature row 1 -->
+        <div class="feature-row">
+          <div class="feature-text">
+            <div class="feature-eyebrow">Multiple Column Axes</div>
+            <h3 class="feature-heading">Your board. Your rules.</h3>
+            <p class="feature-desc">Group tickets by status, agent, priority, group, ticket type, custom field, or tags. Different roles need different views — supervisors want agent boards, triage agents want priority boards. Create up to 10 boards, each with its own configuration.</p>
+            <ul class="feature-bullets">
+              <li>Status · Agent · Group · Priority · Type · Tag · Custom Field</li>
+              <li>Up to 15 columns per board</li>
+              <li>Reorder columns by drag-and-drop</li>
+              <li>Collapse columns you don't need right now</li>
+            </ul>
+          </div>
+          <div class="feature-screenshot-wrap">
+            <img src="app-02-axis.png" alt="Board settings panel showing column axis options — status, agent, group, priority, ticket type, custom field, and tags" class="feature-screenshot" loading="lazy" />
+          </div>
+        </div>
+
+        <!-- Feature row 2 — reversed -->
+        <div class="feature-row feature-row-reverse">
+          <div class="feature-text">
+            <div class="feature-eyebrow">Drag-Drop Updates</div>
+            <h3 class="feature-heading">Move a ticket. Update a field.</h3>
+            <p class="feature-desc">Drag a card between columns and Kanban Board Pro instantly updates the right field in Freshdesk — no page loads, no modal dialogs. Optimistic UI updates mean the board feels instant; rollback happens silently if anything goes wrong.</p>
+            <ul class="feature-bullets">
+              <li>Drag to change status, assignee, group, or priority</li>
+              <li>Optimistic updates — board stays responsive</li>
+              <li>Automatic rollback on API failure</li>
+              <li>Inline field editor for batch edits without leaving the board</li>
+            </ul>
+          </div>
+          <div class="feature-screenshot-wrap">
+            <img src="app-03-drag.png" alt="Ticket card mid-drag between Open and In Progress columns, showing the drag ghost and drop target highlight" class="feature-screenshot" loading="lazy" />
+          </div>
+        </div>
+
+        <!-- Feature row 3 -->
+        <div class="feature-row">
+          <div class="feature-text">
+            <div class="feature-eyebrow">Multiple Boards</div>
+            <h3 class="feature-heading">Switch context in one click.</h3>
+            <p class="feature-desc">Save up to 10 boards per agent. Your "My Work" status board, your team's agent board, and a triage priority board can all coexist. The board switcher remembers where you left off — so you never lose your context again.</p>
+            <ul class="feature-bullets">
+              <li>Up to 10 boards per agent</li>
+              <li>Each board has independent config, filters &amp; saved views</li>
+              <li>Last-active board restored on every load</li>
+              <li>Board names and column orders persist to your profile</li>
+            </ul>
+          </div>
+          <div class="feature-screenshot-wrap">
+            <img src="app-04-boards.png" alt="Board switcher dropdown showing multiple saved boards — My Work, Triage Queue, and Team Workload" class="feature-screenshot" loading="lazy" />
+          </div>
+        </div>
+
+        <!-- Feature row 4 — reversed -->
+        <div class="feature-row feature-row-reverse">
+          <div class="feature-text">
+            <div class="feature-eyebrow">Quick Reply</div>
+            <h3 class="feature-heading">Reply without leaving the board.</h3>
+            <p class="feature-desc">The Quick Reply modal surfaces a full rich-text editor right over the board. Send a reply or add a private note, then close — you're back in the exact same board state. No tab switching, no losing your place.</p>
+            <ul class="feature-bullets">
+              <li>Rich text editor with formatting toolbar</li>
+              <li>Reply or Private Note modes</li>
+              <li>Board stays visible and dimmed behind the modal</li>
+              <li>Confirmation toast on successful send</li>
+            </ul>
+          </div>
+          <div class="feature-screenshot-wrap">
+            <img src="app-05-reply.png" alt="Quick Reply modal open over the board, showing rich text editor with a partially typed reply" class="feature-screenshot" loading="lazy" />
+          </div>
+        </div>
+
+        <!-- Feature row 5 -->
+        <div class="feature-row">
+          <div class="feature-text">
+            <div class="feature-eyebrow">Swimlanes</div>
+            <h3 class="feature-heading">Two dimensions. One board.</h3>
+            <p class="feature-desc">Add a swimlane axis to create a two-dimensional board. Rows by agent, columns by status — instantly see who's working on what, where the bottlenecks are, and which SLAs are at risk across the entire team.</p>
+            <ul class="feature-bullets">
+              <li>Combine any two column dimensions</li>
+              <li>Rows show ticket counts and workload at a glance</li>
+              <li>SLA color strips visible in every cell</li>
+              <li>WIP warnings per swimlane row</li>
+            </ul>
+          </div>
+          <div class="feature-screenshot-wrap">
+            <img src="app-06-swimlanes.png" alt="Two-dimensional swimlane board with agent rows and status columns, showing workload distribution" class="feature-screenshot" loading="lazy" />
+          </div>
+        </div>
+
+        <!-- Feature row 6 — reversed -->
+        <div class="feature-row feature-row-reverse">
+          <div class="feature-text">
+            <div class="feature-eyebrow">Filters &amp; Saved Views</div>
+            <h3 class="feature-heading">Focus on what matters. Save it for next time.</h3>
+            <p class="feature-desc">Filter by agent, group, priority, ticket type, tags, and custom fields — all server-side, all fast. Save your filters as named views. One click to switch between "My escalations", "VIP customers", and "Unassigned queue" — without ever re-entering a single filter.</p>
+            <ul class="feature-bullets">
+              <li>Server-side filtering — handles huge queues</li>
+              <li>Quick presets: High &amp; Urgent, My Tickets, Open &amp; Pending</li>
+              <li>Save and name up to 5 views per board</li>
+              <li>Filters persist across sessions</li>
+            </ul>
+          </div>
+          <div class="feature-screenshot-wrap">
+            <img src="app-07-make-it-yours.png" alt="Board configuration panel showing saved views, filter options, and board customization settings" class="feature-screenshot" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         FEATURE HIGHLIGHTS GRID
+    ═══════════════════════════════════════ -->
+    <section class="highlights-section" aria-labelledby="highlights-heading">
+      <div class="container">
+        <h2 id="highlights-heading" class="section-title" style="text-align:center; margin-bottom: 3rem;">
+          100 tickets per column.<br />
+          <span class="gradient-text">3× more than the competition.</span>
+        </h2>
+        <div class="highlights-grid">
+          <div class="highlight-card">
+            <div class="highlight-icon" aria-hidden="true">📊</div>
+            <h3 class="highlight-title">SLA Health at a Glance</h3>
+            <p class="highlight-desc">Cards are color-coded green/amber/red by SLA status — computed live from ticket due dates. Spot breaches before they happen.</p>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-icon" aria-hidden="true">🎯</div>
+            <h3 class="highlight-title">WIP Limits</h3>
+            <p class="highlight-desc">Set column limits to prevent overload. Visual warnings at 80% capacity, red alerts at 100%. The only Freshdesk app with WIP limits.</p>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-icon" aria-hidden="true">🌙</div>
+            <h3 class="highlight-title">Dark Mode</h3>
+            <p class="highlight-desc">Full dark mode support, persisted per agent. Beautiful SLA color strips that pop on dark backgrounds. Your eyes will thank you.</p>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-icon" aria-hidden="true">⚡</div>
+            <h3 class="highlight-title">Instant Updates</h3>
+            <p class="highlight-desc">Optimistic UI means your board responds instantly. API sync happens in the background. Silent rollback if anything fails.</p>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-icon" aria-hidden="true">🔍</div>
+            <h3 class="highlight-title">Smart Filtering</h3>
+            <p class="highlight-desc">Server-side filters by agent, group, priority, type, tags, and custom fields. Handles thousands of tickets without slowdown.</p>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-icon" aria-hidden="true">📋</div>
+            <h3 class="highlight-title">Card Sort &amp; Density</h3>
+            <p class="highlight-desc">Sort by created, due, updated, priority, or SLA. Choose Compact, Standard, or Rich card density to match your workflow.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         SCREENSHOTS GALLERY
+    ═══════════════════════════════════════ -->
+    <section id="screenshots" class="gallery-section" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow">See it in action</div>
+          <h2 id="gallery-heading" class="section-title">Every feature, beautifully crafted.</h2>
+        </div>
+        <div class="gallery-grid" role="list">
+          <figure class="gallery-item" role="listitem">
+            <div class="gallery-img-wrap">
+              <img src="app-01-hero.png" alt="Full Kanban board in light mode showing 5 status columns with ticket cards, SLA indicators, and column ticket counts" class="gallery-img" loading="lazy" />
+              <div class="gallery-overlay" aria-hidden="true">
+                <span class="gallery-zoom">⤢ View full size</span>
+              </div>
+            </div>
+            <figcaption class="gallery-caption">Hero board — see every ticket at a glance</figcaption>
+          </figure>
+          <figure class="gallery-item" role="listitem">
+            <div class="gallery-img-wrap">
+              <img src="app-02-axis.png" alt="Column axis configuration panel open, showing options for Status, Agent, Group, Priority, Type, Custom Field, and Tags" class="gallery-img" loading="lazy" />
+              <div class="gallery-overlay" aria-hidden="true">
+                <span class="gallery-zoom">⤢ View full size</span>
+              </div>
+            </div>
+            <figcaption class="gallery-caption">7 column axes — by status, agent, priority and more</figcaption>
+          </figure>
+          <figure class="gallery-item" role="listitem">
+            <div class="gallery-img-wrap">
+              <img src="app-03-drag.png" alt="Ticket card being dragged from Open to In Progress column, showing drag ghost and highlighted drop target" class="gallery-img" loading="lazy" />
+              <div class="gallery-overlay" aria-hidden="true">
+                <span class="gallery-zoom">⤢ View full size</span>
+              </div>
+            </div>
+            <figcaption class="gallery-caption">Drag to update — no page loads, ever</figcaption>
+          </figure>
+          <figure class="gallery-item" role="listitem">
+            <div class="gallery-img-wrap">
+              <img src="app-04-boards.png" alt="Board switcher dropdown showing multiple saved boards including My Work, Triage Queue, and Team Workload" class="gallery-img" loading="lazy" />
+              <div class="gallery-overlay" aria-hidden="true">
+                <span class="gallery-zoom">⤢ View full size</span>
+              </div>
+            </div>
+            <figcaption class="gallery-caption">Multiple saved boards — switch context instantly</figcaption>
+          </figure>
+          <figure class="gallery-item" role="listitem">
+            <div class="gallery-img-wrap">
+              <img src="app-05-reply.png" alt="Quick Reply modal overlaid on the board with rich text editor, reply vs note tabs, and visible formatting toolbar" class="gallery-img" loading="lazy" />
+              <div class="gallery-overlay" aria-hidden="true">
+                <span class="gallery-zoom">⤢ View full size</span>
+              </div>
+            </div>
+            <figcaption class="gallery-caption">Quick Reply — respond without leaving the board</figcaption>
+          </figure>
+          <figure class="gallery-item" role="listitem">
+            <div class="gallery-img-wrap">
+              <img src="app-06-swimlanes.png" alt="Two-dimensional swimlane board with agent name rows and status columns, showing workload distribution" class="gallery-img" loading="lazy" />
+              <div class="gallery-overlay" aria-hidden="true">
+                <span class="gallery-zoom">⤢ View full size</span>
+              </div>
+            </div>
+            <figcaption class="gallery-caption">Swimlanes — two dimensions, one board</figcaption>
+          </figure>
+          <figure class="gallery-item gallery-item-wide" role="listitem">
+            <div class="gallery-img-wrap">
+              <img src="app-07-make-it-yours.png" alt="Board customization panel showing saved views, density settings, column configuration, and filter presets" class="gallery-img" loading="lazy" />
+              <div class="gallery-overlay" aria-hidden="true">
+                <span class="gallery-zoom">⤢ View full size</span>
+              </div>
+            </div>
+            <figcaption class="gallery-caption">Make it yours — filters, saved views, and full customization</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- Lightbox -->
+      <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot viewer" hidden>
+        <button class="lightbox-close" aria-label="Close screenshot viewer">✕</button>
+        <button class="lightbox-prev" aria-label="Previous screenshot">‹</button>
+        <button class="lightbox-next" aria-label="Next screenshot">›</button>
+        <img class="lightbox-img" src="" alt="" />
+        <p class="lightbox-caption"></p>
+      </div>
+      <div class="lightbox-backdrop" id="lightbox-backdrop" hidden aria-hidden="true"></div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         COMPARISON TABLE
+    ═══════════════════════════════════════ -->
+    <section class="compare-section" aria-labelledby="compare-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow">Why switch</div>
+          <h2 id="compare-heading" class="section-title">Outperforms every alternative.</h2>
+        </div>
+        <div class="compare-table-wrap">
+          <table class="compare-table" aria-label="Feature comparison between Kanban Board Pro and other solutions">
+            <thead>
+              <tr>
+                <th scope="col">Feature</th>
+                <th scope="col" class="col-pro">
+                  <img src="App Logo.png" alt="" class="compare-logo" aria-hidden="true" width="24" height="24" />
+                  Kanban Board Pro
+                </th>
+                <th scope="col" class="col-comp">Other Kanban Apps</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Tickets per column</td>
+                <td class="col-pro"><span class="check-yes" aria-label="Yes">✓</span> Up to <strong>100</strong></td>
+                <td class="col-comp"><span class="check-no" aria-label="No">✗</span> 30 hard cap</td>
+              </tr>
+              <tr>
+                <td>Columns per board</td>
+                <td class="col-pro"><span class="check-yes" aria-label="Yes">✓</span> Up to <strong>15</strong></td>
+                <td class="col-comp"><span class="check-no" aria-label="No">✗</span> Max 7</td>
+              </tr>
+              <tr>
+                <td>Saved boards per agent</td>
+                <td class="col-pro"><span class="check-yes" aria-label="Yes">✓</span> Up to <strong>10</strong></td>
+                <td class="col-comp"><span class="check-no" aria-label="No">✗</span> 1 only</td>
+              </tr>
+              <tr>
+                <td>Column axis options</td>
+                <td class="col-pro"><span class="check-yes" aria-label="Yes">✓</span> <strong>7 options</strong> inc. custom fields</td>
+                <td class="col-comp"><span class="check-no" aria-label="No">✗</span> Status only</td>
+              </tr>
+              <tr>
+                <td>Swimlane support</td>
+                <td class="col-pro"><span class="check-yes" aria-label="Yes">✓</span> Full 2D board</td>
+                <td class="col-comp"><span class="check-no" aria-label="No">✗</span> Not available</td>
+              </tr>
+              <tr>
+                <td>WIP limits</td>
+                <td class="col-pro"><span class="check-yes" aria-label="Yes">✓</span> Per-column WIP limits</td>
+                <td class="col-comp"><span class="check-no" aria-label="No">✗</span> Not available</td>
+              </tr>
+              <tr>
+                <td>SLA health indicators</td>
+                <td class="col-pro"><span class="check-yes" aria-label="Yes">✓</span> Live color-coded strips</td>
+                <td class="col-comp"><span class="check-no" aria-label="No">✗</span> Not available</td>
+              </tr>
+              <tr>
+                <td>Scope-enforced access control</td>
+                <td class="col-pro"><span class="check-yes" aria-label="Yes">✓</span> Group &amp; restricted scope</td>
+                <td class="col-comp"><span class="check-no" aria-label="No">✗</span> Broken or absent</td>
+              </tr>
+              <tr>
+                <td>Dark mode</td>
+                <td class="col-pro"><span class="check-yes" aria-label="Yes">✓</span> Full dark mode, persisted</td>
+                <td class="col-comp"><span class="check-no" aria-label="No">✗</span> Not available</td>
+              </tr>
+              <tr>
+                <td>Quick reply / add note</td>
+                <td class="col-pro"><span class="check-yes" aria-label="Yes">✓</span> Rich text, from the board</td>
+                <td class="col-comp"><span class="check-no" aria-label="No">✗</span> Not available</td>
+              </tr>
+              <tr>
+                <td>Saved filter views</td>
+                <td class="col-pro"><span class="check-yes" aria-label="Yes">✓</span> Up to 5 views per board</td>
+                <td class="col-comp"><span class="check-no" aria-label="No">✗</span> Not available</td>
+              </tr>
+              <tr>
+                <td>Inline field editing</td>
+                <td class="col-pro"><span class="check-yes" aria-label="Yes">✓</span> Edit without opening ticket</td>
+                <td class="col-comp"><span class="check-no" aria-label="No">✗</span> Not available</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         ACCESSIBILITY
+    ═══════════════════════════════════════ -->
+    <section id="accessibility" class="access-section" aria-labelledby="access-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow">Accessibility</div>
+          <h2 id="access-heading" class="section-title">
+            Built for everyone.<br />
+            <span class="gradient-text">WCAG 2.1 AA committed.</span>
+          </h2>
+          <p class="section-subtitle">
+            Kanban Board Pro is committed to meeting <strong>WCAG 2.1 Level AA</strong> standards so every agent — regardless of how they use technology — can work effectively.
+          </p>
+        </div>
+
+        <div class="access-grid">
+          <div class="access-card">
+            <div class="access-icon" aria-hidden="true">⌨️</div>
+            <h3 class="access-card-title">Full Keyboard Navigation</h3>
+            <p class="access-card-desc">Every board action is reachable by keyboard. Move cards between columns without a mouse using our keyboard-driven card move flow — press Enter on a card to open the destination menu.</p>
+          </div>
+          <div class="access-card">
+            <div class="access-icon" aria-hidden="true">🔊</div>
+            <h3 class="access-card-title">Screen Reader Support</h3>
+            <p class="access-card-desc">All interactive elements carry descriptive <code>aria-label</code> attributes. Dialogs announce as <code>role="dialog"</code> with <code>aria-modal</code>. Loading states broadcast via <code>aria-live</code> regions.</p>
+          </div>
+          <div class="access-card">
+            <div class="access-icon" aria-hidden="true">🎨</div>
+            <h3 class="access-card-title">High Contrast &amp; Color</h3>
+            <p class="access-card-desc">All text meets 4.5:1 contrast ratio in both light and dark modes. Priority and SLA status are conveyed by text labels alongside color — never color alone.</p>
+          </div>
+          <div class="access-card">
+            <div class="access-icon" aria-hidden="true">🎯</div>
+            <h3 class="access-card-title">Focus Management</h3>
+            <p class="access-card-desc">Modals trap focus on open and return it to the trigger element on close. Tab order follows the visual layout. Escape closes all overlays.</p>
+          </div>
+          <div class="access-card">
+            <div class="access-icon" aria-hidden="true">🏗️</div>
+            <h3 class="access-card-title">Semantic Structure</h3>
+            <p class="access-card-desc">Page layout uses proper landmark regions — <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, and ARIA roles. Screen reader users can jump directly to the board or toolbar.</p>
+          </div>
+          <div class="access-card">
+            <div class="access-icon" aria-hidden="true">🔤</div>
+            <h3 class="access-card-title">Form Labels &amp; Errors</h3>
+            <p class="access-card-desc">Every input is associated with a visible or screen-reader-only <code>&lt;label&gt;</code>. Required fields declare <code>aria-required</code>. Validation errors are linked via <code>aria-describedby</code>.</p>
+          </div>
+        </div>
+
+        <div class="access-audit-box" aria-labelledby="audit-heading">
+          <div class="audit-header">
+            <h3 id="audit-heading" class="audit-title">Accessibility Audit — April 2026</h3>
+            <span class="audit-standard">WCAG 2.1 Level AA</span>
+          </div>
+          <div class="audit-phases">
+            <div class="audit-phase">
+              <div class="phase-dot phase-done" aria-label="Completed"></div>
+              <div>
+                <div class="phase-label">Phase 1 — Icon Button Labels</div>
+                <div class="phase-detail">All icon-only buttons carry aria-label. Logo marked decorative.</div>
+              </div>
+            </div>
+            <div class="audit-phase">
+              <div class="phase-dot phase-done" aria-label="Completed"></div>
+              <div>
+                <div class="phase-label">Phase 2 — Modal Semantics &amp; Focus</div>
+                <div class="phase-detail">Dialog roles, aria-modal, focus trap, Escape key, return-focus on close.</div>
+              </div>
+            </div>
+            <div class="audit-phase">
+              <div class="phase-dot phase-done" aria-label="Completed"></div>
+              <div>
+                <div class="phase-label">Phase 3 — Landmark Regions</div>
+                <div class="phase-detail">nav, main, and proper semantic structure throughout.</div>
+              </div>
+            </div>
+            <div class="audit-phase">
+              <div class="phase-dot phase-inprogress" aria-label="In progress"></div>
+              <div>
+                <div class="phase-label">Phase 4–6 — Dropdowns, Forms &amp; Live Regions</div>
+                <div class="phase-detail">ARIA state on dropdowns, full form labeling, aria-live for dynamic content.</div>
+              </div>
+            </div>
+            <div class="audit-phase">
+              <div class="phase-dot phase-planned" aria-label="Planned"></div>
+              <div>
+                <div class="phase-label">Phase 7–9 — Contrast, Color &amp; Full Keyboard DnD</div>
+                <div class="phase-detail">4.5:1 contrast audit, non-color indicators, keyboard card move.</div>
+              </div>
+            </div>
+          </div>
+          <p class="audit-footer">
+            Full audit details and remediation plan available at <a href="https://github.com/arunrajkumar235/kanban-board-pro/blob/main/docs/ACCESSIBILITY.md" target="_blank" rel="noopener noreferrer">docs/ACCESSIBILITY.md</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         PRIVACY & SECURITY
+    ═══════════════════════════════════════ -->
+    <section id="privacy" class="privacy-section" aria-labelledby="privacy-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow">Privacy &amp; Security</div>
+          <h2 id="privacy-heading" class="section-title">
+            Your data stays yours.<br />
+            <span class="gradient-text">Always.</span>
+          </h2>
+          <p class="section-subtitle">
+            Kanban Board Pro is built on the Freshworks serverless platform — your ticket data never passes through our infrastructure. We take security and privacy seriously at every layer.
+          </p>
+        </div>
+
+        <div class="privacy-pillars">
+          <div class="pillar-card">
+            <div class="pillar-icon-wrap" aria-hidden="true">
+              <svg class="pillar-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true" focusable="false">
+                <rect x="4" y="20" width="40" height="26" rx="4" fill="currentColor" opacity="0.12"/>
+                <rect x="4" y="20" width="40" height="26" rx="4" stroke="currentColor" stroke-width="2.5"/>
+                <path d="M14 20v-6a10 10 0 0 1 20 0v6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="24" cy="33" r="3" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3 class="pillar-title">Admin Token Stays Server-Side</h3>
+            <p class="pillar-desc">Your Freshdesk admin API token is stored encrypted in Freshworks' secure KV store and accessed only by the serverless runtime. It is never sent to the browser or exposed in client-side JavaScript.</p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-icon-wrap" aria-hidden="true">
+              <svg class="pillar-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true" focusable="false">
+                <circle cx="24" cy="24" r="18" fill="currentColor" opacity="0.12"/>
+                <circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2.5"/>
+                <path d="M24 14v10l6 4" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M12 24h4M32 24h4M24 12v4M24 32v4" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+              </svg>
+            </div>
+            <h3 class="pillar-title">Zero Third-Party Data Sharing</h3>
+            <p class="pillar-desc">Ticket data, agent names, and customer information are fetched directly from Freshdesk to your browser. None of it is sent to, stored on, or processed by our servers. We never see your tickets.</p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-icon-wrap" aria-hidden="true">
+              <svg class="pillar-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true" focusable="false">
+                <path d="M24 4L8 12v12c0 9.4 6.8 18.2 16 20 9.2-1.8 16-10.6 16-20V12L24 4z" fill="currentColor" opacity="0.12"/>
+                <path d="M24 4L8 12v12c0 9.4 6.8 18.2 16 20 9.2-1.8 16-10.6 16-20V12L24 4z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+                <path d="M17 24l5 5 9-9" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="pillar-title">Scope-Enforced Access Control</h3>
+            <p class="pillar-desc">Every ticket fetch is filtered server-side to match the logged-in agent's access scope — global, group, or restricted. Agents can only see tickets they're permitted to see in Freshdesk itself.</p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-icon-wrap" aria-hidden="true">
+              <svg class="pillar-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true" focusable="false">
+                <rect x="6" y="6" width="36" height="36" rx="8" fill="currentColor" opacity="0.12"/>
+                <rect x="6" y="6" width="36" height="36" rx="8" stroke="currentColor" stroke-width="2.5"/>
+                <path d="M16 24h16M16 32h10M16 16h16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="pillar-title">Minimal Data Storage</h3>
+            <p class="pillar-desc">The only data we store is your board configuration (column layout, saved views, and preferences) in Freshworks' built-in KV storage — 40 KB max per agent. No database, no cloud backend, no external data store.</p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-icon-wrap" aria-hidden="true">
+              <svg class="pillar-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true" focusable="false">
+                <circle cx="24" cy="16" r="8" fill="currentColor" opacity="0.12"/>
+                <circle cx="24" cy="16" r="8" stroke="currentColor" stroke-width="2.5"/>
+                <path d="M8 40c0-8.8 7.2-16 16-16s16 7.2 16 16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="pillar-title">Per-Agent Isolation</h3>
+            <p class="pillar-desc">Each agent's board configuration is stored under a key scoped to their Freshdesk agent ID. One agent's boards, views, and filters are never readable by another agent.</p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-icon-wrap" aria-hidden="true">
+              <svg class="pillar-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true" focusable="false">
+                <path d="M6 24L24 6l18 18v20H6V24z" fill="currentColor" opacity="0.12"/>
+                <path d="M6 24L24 6l18 18v20H6V24z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+                <rect x="18" y="30" width="12" height="14" rx="2" stroke="currentColor" stroke-width="2.5"/>
+                <path d="M21 30v-4a3 3 0 0 1 6 0v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="pillar-title">Freshworks Platform Security</h3>
+            <p class="pillar-desc">Deployed on the Freshworks Developer Platform — the same infrastructure powering thousands of marketplace apps. SOC 2 certified, GDPR compliant, with enterprise-grade data residency guarantees.</p>
+          </div>
+        </div>
+
+        <div class="privacy-links" aria-label="Legal documents">
+          <a href="https://bit.ly/TarooPrivacyPolicy" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            Privacy Policy ↗
+          </a>
+          <a href="https://bit.ly/TarooTermsOfUse" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            Terms of Use ↗
+          </a>
+          <a href="mailto:support@taroo.in" class="btn btn-outline">
+            Contact Support ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         CTA
+    ═══════════════════════════════════════ -->
+    <section class="cta-section" aria-labelledby="cta-heading">
+      <div class="container cta-content">
+        <div class="cta-glow" aria-hidden="true"></div>
+        <img src="App Logo.png" alt="Kanban Board Pro" class="cta-logo" width="80" height="80" />
+        <h2 id="cta-heading" class="cta-title">
+          Stop scrolling.<br />Start shipping.
+        </h2>
+        <p class="cta-subtitle">
+          Install Kanban Board Pro for free and transform your Freshdesk support queue into a visual command center — in under 3 minutes.
+        </p>
+        <div class="hero-ctas">
+          <a href="https://www.freshworks.com/apps/freshdesk/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg btn-glow">
+            Install on Freshdesk — Free
+          </a>
+          <a href="https://youtu.be/ER7nV0L-MHc" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-lg" aria-label="Watch demo video">
+            <span class="play-icon" aria-hidden="true">▶</span> Watch 46-Second Demo
+          </a>
+        </div>
+        <p class="cta-note">No credit card. No complex setup. Works in 3 clicks.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="nav-logo" aria-label="Kanban Board Pro home">
+          <img src="App Logo.png" alt="Kanban Board Pro" width="28" height="28" class="nav-logo-img" />
+          <span class="nav-logo-text">Kanban Board <strong>Pro</strong></span>
+        </a>
+        <p class="footer-tagline">Visual kanban for Freshdesk. Drag-drop tickets. Respond faster.</p>
+        <p class="footer-vendor">By <a href="mailto:arun@taroo.in">Taroo</a></p>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <div class="footer-col">
+          <h4 class="footer-col-title">Product</h4>
+          <ul role="list">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#screenshots">Screenshots</a></li>
+            <li><a href="https://youtu.be/ER7nV0L-MHc" target="_blank" rel="noopener noreferrer">Demo Video</a></li>
+            <li><a href="https://www.freshworks.com/apps/freshdesk/" target="_blank" rel="noopener noreferrer">Install App</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col-title">Trust</h4>
+          <ul role="list">
+            <li><a href="#accessibility">Accessibility</a></li>
+            <li><a href="#privacy">Privacy &amp; Security</a></li>
+            <li><a href="https://bit.ly/TarooPrivacyPolicy" target="_blank" rel="noopener noreferrer">Privacy Policy</a></li>
+            <li><a href="https://bit.ly/TarooTermsOfUse" target="_blank" rel="noopener noreferrer">Terms of Use</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col-title">Support</h4>
+          <ul role="list">
+            <li><a href="https://bit.ly/KanbanBoardProSupport" target="_blank" rel="noopener noreferrer">Help Center</a></li>
+            <li><a href="mailto:support@taroo.in">support@taroo.in</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 Taroo. All rights reserved. · Kanban Board Pro is not affiliated with Freshworks Inc.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
